@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>100-in-1 Classic Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Menu Screen -->
+  <div id="menuScreen" class="screen">
+    <h1>🎮 100-in-1 Classic Games</h1>
+    <div class="stats">
+      <div class="stat"><span class="stat-val" id="statPlayed">0</span><span class="stat-label">Games Played</span></div>
+      <div class="stat"><span class="stat-val" id="statScore">0</span><span class="stat-label">Total Score</span></div>
+      <div class="stat"><span class="stat-val" id="statStreak">0</span><span class="stat-label">Best Streak</span></div>
+    </div>
+    <button class="btn btn-primary" id="btnPlay">▶ Play Random Game</button>
+    <button class="btn btn-secondary" id="btnList">📋 Game List</button>
+  </div>
+
+  <!-- Game Screen -->
+  <div id="gameScreen" class="screen hidden">
+    <div class="game-header">
+      <button class="btn btn-back" id="btnBack">← Back</button>
+      <div class="game-info">
+        <span id="gameNum">Game #1</span>
+        <span id="gameTitle">Game</span>
+      </div>
+      <div class="score-display">Score: <span id="currentScore">0</span></div>
+    </div>
+    <div id="gameInstructions" class="instructions"></div>
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="600" height="400"></canvas>
+    </div>
+    <div class="timer-bar-container">
+      <div class="timer-bar" id="timerFill"></div>
+    </div>
+  </div>
+
+  <!-- Result Screen -->
+  <div id="resultScreen" class="screen hidden">
+    <div id="resultIcon" class="result-icon"></div>
+    <h2 id="resultTitle"></h2>
+    <p id="resultMessage"></p>
+    <button class="btn btn-primary" id="btnNext">▶ Next Game</button>
+    <button class="btn btn-secondary" id="btnMenu">🏠 Main Menu</button>
+  </div>
+
+  <!-- List Screen -->
+  <div id="listScreen" class="screen hidden">
+    <h2>📋 All 100 Games</h2>
+    <div class="game-list" id="gameList"></div>
+    <button class="btn btn-secondary" id="btnListBack">← Back</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
